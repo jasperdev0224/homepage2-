@@ -1,0 +1,95 @@
+body{
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #e0f7fa;
+}
+
+header{
+  background: #00796b;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+nav a{
+  color: white;
+  text-decoration: none;
+  margin: 0 12px;
+  font-weight: bold;
+}
+
+.hero {
+  text-align: center;
+  padding: 50px 20px;
+  background: #b2dfdb;
+}
+
+.hero button{
+  margin-top: 10px;
+  padding: 10px 20px;
+  font-size: 18px;
+  background: #00796b;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.hero button:hover{
+  opacity: 0.8;
+}
+
+.about {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.skills{
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+.skill {
+  background: #004d40;
+  color: white;
+  padding: 15px;
+  margin: 10px;
+  border-radius: 10px;
+  min-width: 80px;
+}
+
+.projects {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.projects .project{
+  display: inline-block;
+  background: #00796b;
+  color: white;
+  margin: 10px;
+  padding: 20px;
+  border-radius: 10px;
+  min-width: 100px;
+}
+
+footer{
+  text-align: center;
+  padding: 20px;
+  background: #004d40;
+  color: #fff;
+}
+
+@media(max-width: 600px) {
+  .skills, .projects{
+    flex-direction: column;
+  }
+
+.skill, .project{
+width: 80%;
+margin: 10px auto;
+}
+
+}
